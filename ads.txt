@@ -1,0 +1,4 @@
+# ads.txt - The Polished Capsule
+# After Mediavine Journey approval, replace this file with the exact lines
+# provided in your Mediavine dashboard, OR use the redirect in netlify.toml.
+# Placeholder only - do not invent seller lines.
